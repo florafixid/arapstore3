@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Top Up Game Termurah & Terpercaya - Dapatkan diamond dan item eksklusif">
+  <title>GameTopUp - Top Up Game & Voucher Digital</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MODAL DISKON OTOMATIS -->
+<div id="discountModal" class="modal-overlay">
+  <div class="modal-card 3d-card">
+    <button class="modal-close" id="closeDiscountModalBtn"><i class="fas fa-times"></i></button>
+    <div class="promo-icon"><i class="fas fa-gem"></i></div>
+    <h2>🔥 FLASH DEAL EKSKLUSIF 🔥</h2>
+    <div class="promo-badge">-25% EXTRA</div>
+    <p class="promo-desc">Gunakan kode <strong>TOPGAME25</strong> untuk diskon tambahan!</p>
+    <div class="promo-highlight">+ FREE BONUS DIAMOND</div>
+    <div class="modal-buttons">
+      <button class="btn-promo-ambil" id="ambilPromoBtn">Ambil Promo Sekarang</button>
+      <button class="btn-promo-close" id="closeModalAltBtn">Tutup</button>
+    </div>
+    <p class="modal-small">*Penawaran terbatas, berlaku untuk semua produk</p>
+  </div>
+</div>
+
+<!-- KONTEN UTAMA -->
+<div id="mainContent" style="display: none;">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-gamepad"></i><span>GameTopUp</span></div>
+    <div class="search-container">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" id="searchInput" placeholder="Cari game, diamond, atau item..." class="search-input">
+      <button id="searchButton" class="search-btn"><i class="fas fa-search"></i> Cari</button>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="game.html">Game</a></li>
+      <li><a href="tracking.html">Lacak Pesanan</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button id="themeToggleBtn" class="theme-toggle"><i class="fas fa-moon"></i></button></li><li><a href="#" id="moreMenuBtn"><i class="fas fa-ellipsis-v"></i></a></li>
+    </ul>
+    <div class="mobile-menu-icon"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <section class="hero-slider">
+    <div class="slider-container">
+      <div class="slide active" style="background-image: linear-gradient(90deg, #0a1a2f, #0f2a44), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200&auto=format'); background-blend-mode: overlay;">
+        <div class="slide-content">
+          <span class="game-tag">FREE FIRE</span>
+          <h1>GIN TAMA <span class="highlight">EXCLUSIVE BUNDLE</span></h1>
+          <p>Dapatkan bundle limited & efek senjata terbaru!</p>
+          <div class="price-badge">UP TO 45% OFF</div>
+          <button class="btn-slider">Beli Sekarang →</button>
+        </div>
+      </div>
+      <div class="slide" style="background-image: linear-gradient(90deg, #0b1426, #1e2a47), url('https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=1200&auto=format'); background-blend-mode: overlay;">
+        <div class="slide-content">
+          <span class="game-tag">MOBILE LEGENDS</span>
+          <h1>Weekly Diamond Pass <span class="highlight">+45% Bonus</span></h1>
+          <p>Top up sekarang dan dapatkan skin epic gratis!</p>
+          <div class="price-badge">FLASH SALE</div>
+          <button class="btn-slider">Claim Promo →</button>
+        </div>
+      </div>
+      <div class="slide" style="background-image: linear-gradient(90deg, #101c2c, #0f2b3b), url('https://images.unsplash.com/photo-1551103782-8ab07afd45c1?w=1200&auto=format'); background-blend-mode: overlay;">
+        <div class="slide-content">
+          <span class="game-tag">GENSHIN IMPACT</span>
+          <h1>Welkin Moon <span class="highlight">+ Genesis</span></h1>
+          <p>Daily Primogems, harga spesial minggu ini</p>
+          <div class="price-badge">-20% OFF</div>
+          <button class="btn-slider">Bundling →</button>
+        </div>
+      </div>
+    </div>
+    <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+    <div class="dots-container"></div>
+  </section>
+
+  <!-- Flash Deal + Countdown -->
+ <section class="flash-deal-section">
+  <div class="section-header">
+    <div class="title-wrap">
+      <i class="fas fa-bolt flash-icon"></i>
+      <h2>Flash Deal</h2>
+      <div class="countdown-timer" id="countdownTimer">
+        <span id="days">00</span>d <span id="hours">00</span>h <span id="minutes">00</span>m <span id="seconds">00</span>s
+      </div>
+    </div>
+    <span class="deal-badge">🔥 Terbatas!</span>
+  </div>
+  <div class="products-grid" id="productsGrid">
+    <div class="product-card" data-name="Mobile Legends Weekly Diamond Pass">
+      <div class="badge-discount">-45% OFF</div>
+      <div class="product-img"><img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=150&auto=format" alt="MLBB"></div>
+      <h3>Mobile Legends <br>Weekly Diamond Pass</h3>
+      <div class="price"><span class="old-price">Rp 110.000</span><span class="new-price">Rp 60.500</span></div>
+      <div class="product-meta">+ 220 Diamond bonus</div>
+      <button class="btn-topup" data-product="Mobile Legends Weekly Diamond Pass" data-price="Rp 60.500" data-discount="45% OFF">Top Up</button>
+    </div>
+    <div class="product-card" data-name="Free Fire 210 Diamonds">
+      <div class="badge-discount">-2% OFF</div>
+      <div class="product-img"><img src="https://images.unsplash.com/photo-1598387993281-cecf8b71a8f8?w=150&auto=format" alt="FF"></div>
+      <h3>Free Fire <br>210 Diamonds</h3>
+      <div class="price"><span class="old-price">Rp 65.000</span><span class="new-price">Rp 63.700</span></div>
+      <div class="product-meta">Instant Delivery</div>
+      <button class="btn-topup" data-product="Free Fire 210 Diamonds" data-price="Rp 63.700" data-discount="2% OFF">Top Up</button>
+    </div>
+    <div class="product-card" data-name="Free Fire 355 Diamonds">
+      <div class="badge-discount">-2% OFF</div>
+      <div class="product-img"><img src="https://images.unsplash.com/photo-1598387993281-cecf8b71a8f8?w=150&auto=format" alt="FF"></div>
+      <h3>Free Fire <br>355 Diamonds</h3>
+      <div class="price"><span class="old-price">Rp 105.000</span><span class="new-price">Rp 102.900</span></div>
+      <div class="product-meta">Bonus 5 Diamond</div>
+      <button class="btn-topup" data-product="Free Fire 355 Diamonds" data-price="Rp 102.900" data-discount="2% OFF">Top Up</button>
+    </div>
+    <div class="product-card" data-name="Valorant Points 1000VP">
+      <div class="badge-discount">-5% OFF</div>
+      <div class="product-img"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=150&auto=format" alt="VAL"></div>
+      <h3>Valorant <br>1000 Valorant Points</h3>
+      <div class="price"><span class="old-price">Rp 175.000</span><span class="new-price">Rp 166.250</span></div>
+      <div class="product-meta">+ Radianite Points</div>
+      <button class="btn-topup" data-product="Valorant 1000 VP" data-price="Rp 166.250" data-discount="5% OFF">Top Up</button>
+    </div>
+  </div>
+</section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <i class="fas fa-gamepad"></i>
+        <span>GameTopUp</span>
+        <p>Top up game & voucher digital terpercaya #1 di Indonesia. Proses cepat 24 jam.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a href="contact.html"><i class="fab fa-whatsapp"></i> +62 812 3456 7890</a></li>
+          <li><a href="mailto:support@gametopup.id"><i class="far fa-envelope"></i> support@gametopup.id</a></li>
+          <li><a href="#">Syarat & Ketentuan</a></li>
+        </ul>
+      </div>
+      <div class="footer-sosmed">
+        <h4>Ikuti Kami</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+        </div>
+        <div class="payment-method">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 GameTopUp - All rights reserved. Harga dapat berubah sewaktu-waktu.</p>
+    </div>
+  </footer>
+  <!-- MODAL MENU TIGA TITIK (MORE MENU) -->
+<div id="moreMenuModal" class="more-menu-modal">
+  <div class="more-menu-card">
+    <button class="modal-close" id="closeMoreMenuBtn"><i class="fas fa-times"></i></button>
+    <h4><i class="fas fa-bars"></i> Menu Lainnya</h4>
+    <ul class="more-menu-list">
+      <li><a href="index.html"><i class="fas fa-home"></i> Beranda</a></li>
+      <li><a href="game.html"><i class="fas fa-gamepad"></i> Game</a></li>
+      <li><a href="tracking.html"><i class="fas fa-search"></i> Lacak Pesanan</a></li>
+      <li><a href="promo.html"><i class="fas fa-tags"></i> Promo</a></li>
+      <li><a href="contact.html"><i class="fas fa-headset"></i> Contact</a></li>
+      <li><button id="themeToggleBtnMobile" class="theme-toggle-mobile"><i class="fas fa-moon"></i> Dark/Light Mode</button></li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- Modal Order WhatsApp (popup) -->
+<div id="orderModal" class="modal-overlay order-modal-hidden">
+  <div class="modal-card order-card">
+    <button class="modal-close" id="closeOrderModal"><i class="fas fa-times"></i></button>
+    <i class="fas fa-shopping-cart order-icon"></i>
+    <h3>Detail Pesanan</h3>
+    <div class="order-detail-list">
+      <p><strong>Produk:</strong> <span id="orderProductName">-</span></p>
+      <p><strong>Diskon:</strong> <span id="orderDiscount">-</span></p>
+      <p><strong>Harga Final:</strong> <span id="orderPrice" class="highlight-price">-</span></p>
+      <p><strong>Metode:</strong> Top-Up via WhatsApp</p>
+    </div>
+    <p class="info-note">Klik konfirmasi untuk melanjutkan pembayaran & pengiriman otomatis.</p>
+    <div class="modal-buttons">
+      <button class="btn-cancel" id="cancelOrderBtn">Batal</button>
+      <button class="btn-whatsapp" id="confirmWhatsappBtn"><i class="fab fa-whatsapp"></i> Lanjut ke WhatsApp</button>
+    </div>
+  </div>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

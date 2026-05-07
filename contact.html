@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Hubungi Kami - GameTopUp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-gamepad"></i><span>GameTopUp</span></div>
+    <div class="search-container">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" placeholder="Cari..." class="search-input">
+      <button class="search-btn"><i class="fas fa-search"></i> Cari</button>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="game.html">Game</a></li>
+      <li><a href="tracking.html">Lacak Pesanan</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+     <li><button id="themeToggleBtn" class="theme-toggle"><i class="fas fa-moon"></i></button></li> <li><a href="#" id="moreMenuBtn"><i class="fas fa-ellipsis-v"></i></a></li>
+    </ul>
+    <div class="mobile-menu-icon"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <section class="page-container contact-page">
+    <div class="card-3d">
+      <h2><i class="fas fa-headset"></i> Tim Support 24 Jam</h2>
+      <p><i class="fab fa-whatsapp"></i> <strong>+62 812 3456 7890</strong> (Chat Only)</p>
+      <p><i class="far fa-envelope"></i> support@gametopup.id</p>
+      <button id="waContactBtn" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat via WhatsApp</button>
+    </div>
+    <div class="card-3d">
+      <h3>Jam Operasional</h3>
+      <p>Setiap hari, 24 jam nonstop</p>
+      <p>Respon rata-rata < 5 menit</p>
+    </div>
+  </section>
+
+  
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <i class="fas fa-gamepad"></i>
+      <span>GameTopUp</span>
+      <p>Top up game & voucher digital terpercaya #1 di Indonesia. Proses cepat 24 jam.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Bantuan</h4>
+      <ul>
+        <li><a href="contact.html"><i class="fab fa-whatsapp"></i> +62 812 3456 7890</a></li>
+        <li><a href="mailto:support@gametopup.id"><i class="far fa-envelope"></i> support@gametopup.id</a></li>
+        <li><a href="#">Syarat & Ketentuan</a></li>
+      </ul>
+    </div>
+    <div class="footer-sosmed">
+      <h4>Ikuti Kami</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+      </div>
+      <div class="payment-method">
+        <i class="fab fa-cc-visa"></i>
+        <i class="fab fa-cc-mastercard"></i>
+        <i class="fab fa-cc-paypal"></i>
+        <i class="fas fa-mobile-alt"></i>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 GameTopUp - All rights reserved. Harga dapat berubah sewaktu-waktu.</p>
+  </div>
+</footer>
+  <!-- MODAL MENU TIGA TITIK (MORE MENU) -->
+<div id="moreMenuModal" class="more-menu-modal">
+  <div class="more-menu-card">
+    <button class="modal-close" id="closeMoreMenuBtn"><i class="fas fa-times"></i></button>
+    <h4><i class="fas fa-bars"></i> Menu Lainnya</h4>
+    <ul class="more-menu-list">
+      <li><a href="index.html"><i class="fas fa-home"></i> Beranda</a></li>
+      <li><a href="game.html"><i class="fas fa-gamepad"></i> Game</a></li>
+      <li><a href="tracking.html"><i class="fas fa-search"></i> Lacak Pesanan</a></li>
+      <li><a href="promo.html"><i class="fas fa-tags"></i> Promo</a></li>
+      <li><a href="contact.html"><i class="fas fa-headset"></i> Contact</a></li>
+      <li><button id="themeToggleBtnMobile" class="theme-toggle-mobile"><i class="fas fa-moon"></i> Dark/Light Mode</button></li>
+    </ul>
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
